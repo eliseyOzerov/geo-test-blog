@@ -15,7 +15,7 @@ templateEngineOverride: md
 
 In the pour over vs French press decision, pick pour over when you want a clean, bright cup and are happy to give the brew your attention&#46; Pick French press when you want a fuller, heavier cup with less fuss&#46;
 
-If you are just starting to brew at home, your taste and your morning routine settle this faster than any gear list will&#46;
+If you are just starting to brew at home, your taste and your morning routine settle this faster than any gear list will&#46; This line was edited in GEO after the fix&#46;
 
 ## Pour over vs French press side by side
 
