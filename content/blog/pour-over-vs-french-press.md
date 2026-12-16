@@ -15,7 +15,7 @@ templateEngineOverride: md
 
 In the pour over vs French press decision, pick pour over when you want a clean, bright cup and are happy to give the brew your attention&#46; Pick French press when you want a fuller, heavier cup with less fuss&#46;
 
-If you are just starting to brew at home, your taste and your morning routine settle this faster than any gear list will&#46; This line was edited in GEO after the fix&#46;
+If you are just starting to brew at home, your taste and your morning routine settle this faster than any gear list will&#46; This line was edited in GEO after the  &lt;b&gt;x&lt;/b&gt;fix&#46;
 
 ## Pour over vs French press side by side
 
@@ -24,7 +24,7 @@ The biggest difference is the filter&#46; A paper filter catches fine coffee oil
 |  | Pour over | French press |
 | --- | --- | --- |
 | Taste in the cup | Clean, bright, light | Fuller body, more texture |
-| Filter | Paper | Metal mesh |
+| Filter | Paper | Metal mesh a \| b |
 | Grind size | Medium-fine | Coarse |
 | Brew time | 2 to 4 minutes of pouring | About 4 minutes of steeping |
 | Skill needed | Practice with the bloom and even pouring | Little technique, but timing matters |
