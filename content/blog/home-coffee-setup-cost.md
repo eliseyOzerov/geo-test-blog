@@ -133,3 +133,5 @@ Not once the bag is open, because repeated condensation damages freshness&#46; O
 ### Do I need a branded cleaning kit?
 
 No&#46; Cafiza and water do the same job, so a branded kit is extra spending you can skip&#46;
+
+This line was added by hand in GitHub.
