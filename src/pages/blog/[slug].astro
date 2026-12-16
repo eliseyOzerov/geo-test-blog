@@ -1,0 +1,16 @@
+---
+import { posts } from "../../posts";
+export function getStaticPaths() {
+  return posts.map((p) => ({ params: { slug: p.slug }, props: { post: p } }));
+}
+const { post } = Astro.props;
+const { Content } = post;
+---
+<html lang="en">
+  <head><meta charset="utf-8" /><title>{post.title}</title><meta name="description" content={post.description} /></head>
+  <body style="font-family: system-ui; max-width: 40rem; margin: 2rem auto;">
+    <p><a href="/">← All posts</a></p>
+    <h1>{post.title}</h1>
+    <Content />
+  </body>
+</html>

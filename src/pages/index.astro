@@ -1,0 +1,11 @@
+---
+import { posts } from "../posts";
+---
+<html lang="en">
+  <head><meta charset="utf-8" /><title>GEO test blog</title></head>
+  <body style="font-family: system-ui; max-width: 40rem; margin: 2rem auto;">
+    <h1>GEO test blog</h1>
+    <p>A throwaway site for testing WYNGO GEO's GitHub publishing.</p>
+    <ul>{posts.map((p) => <li><a href={`/blog/${p.slug}`}>{p.title}</a> <small>{p.date}</small></li>)}</ul>
+  </body>
+</html>
