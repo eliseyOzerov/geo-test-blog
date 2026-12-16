@@ -15,7 +15,7 @@ templateEngineOverride: md
 
 A realistic home coffee setup cost is $80 to $450 for pour-over and $400 to $1,000+ for espresso, [based on one 2026 setup guide](https://coffeeversus.com/blog/home-coffee-setup-guide)&#46; The total stays low if you spend on the grinder first, because the brewer, kettle, scale and beans each move the number in different ways&#46;
 
-If you are starting from nothing, the choices below show where each dollar goes and which ones you can skip&#46; This line was edited in GEO
+If you are starting from nothing, the choices below show where each dollar goes and which ones you can skip&#46; This line was edited in GEO and again
 
 ## What moves the home coffee setup cost
 
@@ -133,5 +133,3 @@ Not once the bag is open, because repeated condensation damages freshness&#46; O
 ### Do I need a branded cleaning kit?
 
 No&#46; Cafiza and water do the same job, so a branded kit is extra spending you can skip&#46;
-
-This line was added by hand in GitHub.
