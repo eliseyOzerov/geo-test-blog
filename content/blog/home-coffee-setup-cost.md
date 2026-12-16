@@ -15,22 +15,65 @@ templateEngineOverride: md
 
 A realistic home coffee setup cost is $80 to $450 for pour-over and $400 to $1,000+ for espresso, [based on one 2026 setup guide](https://coffeeversus.com/blog/home-coffee-setup-guide)&#46; The total stays low if you spend on the grinder first, because the brewer, kettle, scale and beans each move the number in different ways&#46;
 
-If you are starting from nothing, the choices below show where each dollar goes and which ones you can skip&#46;
+If you are starting from nothing, the choices below show where each dollar goes and which ones you can skip&#46; This line was edited in GEO
 
 ## What moves the home coffee setup cost
 
 The figures in this table come from the same setup guide unless a row says otherwise&#46;
 
-| What changes the total | What it costs or does | Why it matters |
-| --- | --- | --- |
-| Grinder | Baratza Encore ESP is $199 | Suggested espresso split is roughly 40% grinder, 50% machine, 10% extras |
-| Entry espresso machine | De'Longhi Stilosa is $150; Dedica Style is $250 | Paired with the Encore ESP, the total lands at $400 to $450 |
-| Mid-range espresso | Gaggia Classic Pro is $549; with an Encore ESP or Virtuoso+ the total is $750 to $800 | Keeps grinder and machine as separate, upgradeable pieces |
-| All-in-one espresso | Breville Barista Express is $700 | Grinds, doses and tamps in one body |
-| Filter brewing | Pour-over setups run $80 to $450 | Needs far less counter space and fewer parts |
-| Machines under roughly $200 | [Weak pumps, unstable temperatures and poor steam wands](https://masteringcoffee.com/best-coffee-gear-2026/) | Often hated within a month, so the saving can be wasted |
-| Scale and tamper | A scale reading to 0&#46;1g and a tamper matching your portafilter diameter | Small purchases, but espresso needs both |
-| Beans | $9&#46;72 per pound (Bureau of Labor Statistics, April 2026) | The one cost that never stops |
+What changes the total
+
+What it costs or does
+
+Why it matters
+
+Grinder
+
+Baratza Encore ESP is $199
+
+Suggested espresso split is roughly 40% grinder, 50% machine, 10% extras
+
+Entry espresso machine
+
+De'Longhi Stilosa is $150; Dedica Style is $250
+
+Paired with the Encore ESP, the total lands at $400 to $450
+
+Mid-range espresso
+
+Gaggia Classic Pro is $549; with an Encore ESP or Virtuoso+ the total is $750 to $800
+
+Keeps grinder and machine as separate, upgradeable pieces
+
+All-in-one espresso
+
+Breville Barista Express is $700
+
+Grinds, doses and tamps in one body
+
+Filter brewing
+
+Pour-over setups run $80 to $450
+
+Needs far less counter space and fewer parts
+
+Machines under roughly $200
+
+[Weak pumps, unstable temperatures and poor steam wands](https://masteringcoffee.com/best-coffee-gear-2026/)
+
+Often hated within a month, so the saving can be wasted
+
+Scale and tamper
+
+A scale reading to 0&#46;1g and a tamper matching your portafilter diameter
+
+Small purchases, but espresso needs both
+
+Beans
+
+$9&#46;72 per pound (Bureau of Labor Statistics, April 2026)
+
+The one cost that never stops
 
 One guide cautions against machines under roughly $200&#46; The $150 Stilosa sits just below that line, so if you can stretch, the $250 Dedica Style is the safer entry point&#46;
 
